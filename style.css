@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #031b2e;
+    color: white;
+}
+
+.universe {
+    text-align: center;
+    background-color: #062a4d;
+    padding: 20px;
+}
+
+
+
+.nav {
+    background-color: #0a3a63;
+    text-align: center;
+    padding: 12px;
+}
+
+.nav a {
+    color: rgb(239, 232, 232);
+    margin: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav a:hover {
+    color: #4dc2e6;
+}
+
+.solar {
+    background-color: #082a45;
+    width: 80%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.bottom {
+    text-align: center;
+    padding: 25px;
+    background-color: #082a45;
+    border-radius: 10px;
+    width: 100%;
+
+}
+
+.head {
+    color: #4dc2e6;
+}
